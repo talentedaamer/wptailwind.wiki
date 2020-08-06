@@ -23,6 +23,7 @@ Theme main action hook where standard WordPress look is hooked using `wptw_do_lo
 
 ### `wptw_sidebar`
 **@hooked: wptw_do_sidebar**
+
 _add_action( 'wptw_sidebar', 'wptw_do_sidebar', 10 );_
 
 Theme main sidebar action hook where default sidebar is hooked using `wptw_do_sidebar()` function.
