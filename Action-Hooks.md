@@ -26,3 +26,5 @@ Theme main action hook where standard WordPress look is hooked using `wptw_do_lo
 Theme main sidebar action hook where default sidebar is hooked using `wptw_do_sidebar()` function.
 
 ***
+### `wptw_after_footer`
+Action hook before the closing body tag. right after theme wp_footer action hook.
