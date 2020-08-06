@@ -15,8 +15,14 @@ Action hook after the closing of theme header section. right before theme main c
 
 ### `wptw_loop`
 **@hooked: wptw_do_loop**
+
 Theme main action hook where standard WordPress look is hooked using `wptw_do_loop()` function.
+
+***
 
 ### `wptw_sidebar`
 **@hooked: wptw_do_sidebar**
+
 Theme main sidebar action hook where default sidebar is hooked using `wptw_do_sidebar()` function.
+
+***
