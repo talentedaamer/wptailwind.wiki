@@ -51,4 +51,4 @@
 ***
 
 ### `wptw_is_comment_by_post_author()`
-**@return : *boolean*
+**@return : *boolean**
